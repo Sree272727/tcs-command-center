@@ -1,0 +1,149 @@
+/* ============================================================
+   KPI Cards - Dashboard Component Styles
+   ============================================================ */
+
+.kpiGrid {
+  margin-bottom: 24px;
+}
+
+.kpiCard {
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: default;
+  height: 100%;
+}
+
+.kpiCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.kpiCard::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  border-radius: 4px 0 0 4px;
+}
+
+/* Gradient border colors - applied via inline style */
+.gradientBorder {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  border-radius: 4px 0 0 4px;
+}
+
+.cardContent {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cardHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.cardInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.iconWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.cardTitle {
+  font-size: 13px;
+  color: rgba(0, 0, 0, 0.45);
+  margin-bottom: 4px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.cardValue {
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: rgba(0, 0, 0, 0.88);
+  margin: 0;
+}
+
+.valueSuffix {
+  font-size: 16px;
+  font-weight: 500;
+  margin-left: 2px;
+  color: rgba(0, 0, 0, 0.65);
+}
+
+.changeRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.changeIndicator {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 12px;
+}
+
+.changeUp {
+  color: #52c41a;
+  background: rgba(82, 196, 26, 0.08);
+}
+
+.changeDown {
+  color: #ff4d4f;
+  background: rgba(255, 77, 79, 0.08);
+}
+
+.changeNeutral {
+  color: rgba(0, 0, 0, 0.45);
+  background: rgba(0, 0, 0, 0.04);
+}
+
+.sparklineContainer {
+  width: 80px;
+  height: 32px;
+  flex-shrink: 0;
+}
+
+/* Column styling */
+.kpiCol {
+  margin-bottom: 16px;
+}
+
+/* Dark mode adjustments (if needed) */
+:global(.dark) .cardTitle {
+  color: rgba(255, 255, 255, 0.45);
+}
+
+:global(.dark) .cardValue {
+  color: rgba(255, 255, 255, 0.88);
+}
+
+:global(.dark) .valueSuffix {
+  color: rgba(255, 255, 255, 0.65);
+}
